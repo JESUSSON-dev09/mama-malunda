@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama Malunda House Of Cakes</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        header {
+            background: #e74c3c;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background-image: url('https://images.pexels.com/photos/3026801/pexels-photo-3026801.jpeg');
+       background-size: cover;
+       background-position: center;
+       text-align: center;
+       padding: 80px 20px;
+       color: white;
+        }
+        .hero h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        .hero button {
+            margin-top: 20px;
+            padding: 10px 25px;
+            font-size: 1rem;
+            background:#e74c3c;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .section {
+            padding:50px 20px;
+            text-align: center;
+        }
+        .gallery img {
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        form input, form textarea {
+        width: 80%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        }
+        form button {
+            padding: 10px 25px;
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        footer a {
+            color: #e74c3c;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mama Malunda House Of Cakes</h1>
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="#gallery">Keki zetu</a>
+            <a href="#about">About</a>
+           <a href="#contact">Contact</a> 
+        </nav>
+    </header>
+    <section class="hero" id="Home">
+        <h1>Keki Tamu,Zilizo Tengenezwa na upendo wa hali ya juu</h1>
+        <!--Bofya kitufe uagize (whatsapp link)-->
+        <a href="https://wa.me/0757952084" target="_blank">
+            <button>Eka Oda Yako</button>
+        </a>
+        <!--replace 0757952084 with Mama Malunda actual number-->
+    </section>
+    <section class="section" id="gallery">
+        <h2>Keki Zetu kutoka Mama Malunda House Of Cake</h2>
+        <div class="gallery">
+            <img src="https://images.pexels.com/photos/45202/chocolate-cake-dessert-cream-45202.jpeg" alt="Chocolate cake">
+            <img src="https://images.pexels.com/photos/3024781/pexels-photo-3024781.jpeg" alt="Birthday cakes">
+            <img src="https://images.pexels.com/photos/3024784/pexels-photo-3024784.jpeg" alt="Cupcakes">
+            <img src="https://images.pexels.com/photos/3024785/pexels-photo-3024785.jpeg" alt="Wedding Cake"
+        </div>
+    </section>
+    <section class="section" id="about">
+        <h2>Taarifa Zaidi Kuhusu Biashara yetu.</h2>
+        <p>Mama Malunda House Of Cakes ni mzoefu na mbobezi mkubwa wakutengeneza keki tamu na zenye mvuto halisi kulingana na tukio husika.mpango mkakatiwetu kama house of cakes ni kufanya kila kionjo cha keki zetu kinakuwa kumbukumbu mdomoni mwako.JESUS IS KING</p>
+    </section>
+        <section class="section" id="contact">
+        <h2>Contact/order</h2>
+        <p>Phone:0757952084</p>
+        <p>Email:</p>
+        <p>Address:</p>
+    <!--Contact Form(whatsapp functionality)-->
+    <form onsubmit="return sendwhatsapp();">
+        <input type="text" id="name" placeholder="Your name"required><br>
+        <input type="email" id="email" placeholder="Your Email"required><br>
+        <textarea id="message" placeholder="Your Message" rows="5" required></textarea><br>
+       <button type="submit">Send Message</button> 
+    </form>
+    <script>
+        function sendwhatsapp() {
+            var name = document.getElementById('name').value;
+           var email = document.getElementById('email').value;
+           var message = document.getElementById('message').value;
+           var Phone = "0757952084";//Mama Malunda's number without international codes
+           var url = "https://wa.me/"+ phone + "?text=" + encodeURIcomponent(text);
+           window.open(url, "_blank");return false 
+        }
+    </script>
+        </section>
+        <footer>
+            <p>@ 2026 Mama Malunda House Of Cake|JESUS IS KING</p>
+        </footer>
+</body>
+</html>
